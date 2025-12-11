@@ -4,7 +4,7 @@
   "description": "CLI utility that trims SVG files to the bounding box of their objects.",
   "main": "src/cropper.js",
   "scripts": {
-    "test": "node ./bin/svg-crop-to-object.js --help"
+    "test": "node --test \"tests/**/*.test.js\""
   },
   "bin": {
     "svg-crop-to-object": "./bin/svg-crop-to-object.js"
@@ -15,7 +15,12 @@
   "type": "module",
   "dependencies": {
     "@xmldom/xmldom": "^0.8.11",
-    "svg-path-bounds": "^1.0.2",
+    "abs-svg-path": "^0.1.1",
+  
+    "normalize-svg-path": "^1.1.0",
+    "parse-svg-path": "^0.1.2",
+   
+  
     "svgpath": "^2.6.0"
   }
 }

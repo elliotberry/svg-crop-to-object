@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 
-import {cropSvgFile} from './lib/cropper';
+import cropSvgFile from './lib/cropper.js';
 
 function printHelp() {
   console.log(`Usage: svg-crop-to-object <input.svg> [options]
